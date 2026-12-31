@@ -1,10 +1,10 @@
-# kamilly
+# Kamilly Quadros
 
 *Technology, data & continuous learning.*
 
-Olá! Sou Kamilly, interessada em tecnologia, ciência de dados e inteligência artificial.
+Hello! I'm Kamilly, interested in technology, data science, and artificial intelligence.
 
-Atualmente, explorando conhecimentos e desenvolvendo projetos que conectam tecnologia, análise de dados e resolução de problemas.
+Currently exploring new ideas and developing projects that connect technology, data analysis, and problem-solving.
 
 ### Interests
 - Data Science & Analytics
@@ -17,4 +17,4 @@ Atualmente, explorando conhecimentos e desenvolvendo projetos que conectam tecno
 
 ---
 
-<sub>Learning, building and evolving.</sub>
+<sub>Learning, building, and evolving.</sub>
